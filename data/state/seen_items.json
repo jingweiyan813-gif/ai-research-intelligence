@@ -1236,8 +1236,8 @@
     "title": "Perplexity and Intelligence",
     "source": "company_blogs",
     "first_seen_at": "2026-11-23T19:40:26.077378+00:00",
-    "last_seen_at": "2026-11-23T19:40:26.077378+00:00",
-    "seen_count": 1
+    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "seen_count": 2
   },
   "item_6680bb9c7d15": {
     "item_id": "item_6680bb9c7d15",
@@ -1246,8 +1246,8 @@
     "title": "Combatting adversarial distillation",
     "source": "company_blogs",
     "first_seen_at": "2026-11-23T19:40:26.077378+00:00",
-    "last_seen_at": "2026-11-23T19:40:26.077378+00:00",
-    "seen_count": 1
+    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "seen_count": 2
   },
   "item_2a2973ee3be9": {
     "item_id": "item_2a2973ee3be9",
@@ -1256,8 +1256,8 @@
     "title": "Can AI help scientists identify promising drug candidates?",
     "source": "company_blogs",
     "first_seen_at": "2026-11-23T19:40:26.077378+00:00",
-    "last_seen_at": "2026-11-23T19:40:26.077378+00:00",
-    "seen_count": 1
+    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "seen_count": 2
   },
   "item_7435218e65cc": {
     "item_id": "item_7435218e65cc",
@@ -1266,8 +1266,8 @@
     "title": "Research acceleration: The jagged frontier",
     "source": "company_blogs",
     "first_seen_at": "2026-11-23T19:40:26.077378+00:00",
-    "last_seen_at": "2026-11-23T19:40:26.077378+00:00",
-    "seen_count": 1
+    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "seen_count": 2
   },
   "item_36b7e0626f0d": {
     "item_id": "item_36b7e0626f0d",
@@ -1276,8 +1276,8 @@
     "title": "Managing frontier AI risk: From training to deployment",
     "source": "company_blogs",
     "first_seen_at": "2026-11-23T19:40:26.077378+00:00",
-    "last_seen_at": "2026-11-23T19:40:26.077378+00:00",
-    "seen_count": 1
+    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "seen_count": 2
   },
   "item_706c22ab5cd7": {
     "item_id": "item_706c22ab5cd7",
@@ -1307,6 +1307,56 @@
     "source": "company_blogs",
     "first_seen_at": "2026-11-23T19:40:26.077378+00:00",
     "last_seen_at": "2026-11-23T19:40:26.077378+00:00",
+    "seen_count": 1
+  },
+  "item_fe3644c7f370": {
+    "item_id": "item_fe3644c7f370",
+    "canonical_url": "https://openai.com/business/customer-stories/netomi-2026",
+    "content_fingerprint": "df1ff2430631f79fcc68a8a7d0d98619e3865e69d930fda19888fd2d18ce4a74",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "source": "company_blogs",
+    "first_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "seen_count": 1
+  },
+  "item_c4be4acbdf56": {
+    "item_id": "item_c4be4acbdf56",
+    "canonical_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "content_fingerprint": "639fdab24eccb5d1c3c9b55942846a35d475cfcba72104e4cf9dd8d5eff902c8",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "source": "company_blogs",
+    "first_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "seen_count": 1
+  },
+  "item_f41d13c97db2": {
+    "item_id": "item_f41d13c97db2",
+    "canonical_url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "content_fingerprint": "6ca044643ad640124ba4d6c0102a756c02b348310022ed048839798c598e2bd2",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "source": "company_blogs",
+    "first_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "seen_count": 1
+  },
+  "item_19ffd07df8ac": {
+    "item_id": "item_19ffd07df8ac",
+    "canonical_url": "https://openai.com/business/customer-stories/ifood",
+    "content_fingerprint": "f824ab269e1e46bc37975ad24ca8e1249745d0e2331045617df2e03d7fec32c7",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "source": "company_blogs",
+    "first_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "seen_count": 1
+  },
+  "item_6bbaccf53a34": {
+    "item_id": "item_6bbaccf53a34",
+    "canonical_url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+    "content_fingerprint": "0d732181ba4a8e0e8298d723002caf9b3925d28269bd0296693458808158fce8",
+    "title": "Richpanel helps companies automate 50% of support in 30 days",
+    "source": "company_blogs",
+    "first_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
     "seen_count": 1
   }
 }

@@ -5487,11 +5487,11 @@
   },
   "2026-11-30": {
     "ai_agents": {
-      "item_count": 3,
+      "item_count": 4,
       "paper_count": 0,
       "repo_count": 0,
       "hn_count": 0,
-      "company_count": 3,
+      "company_count": 4,
       "source_count": 1
     },
     "coding_agents": {
@@ -5519,11 +5519,11 @@
       "source_count": 1
     },
     "research_automation": {
-      "item_count": 2,
+      "item_count": 3,
       "paper_count": 0,
       "repo_count": 0,
       "hn_count": 0,
-      "company_count": 2,
+      "company_count": 3,
       "source_count": 1
     }
   }
