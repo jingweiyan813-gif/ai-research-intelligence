@@ -1236,8 +1236,8 @@
     "title": "Perplexity and Intelligence",
     "source": "company_blogs",
     "first_seen_at": "2026-11-23T19:40:26.077378+00:00",
-    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
-    "seen_count": 2
+    "last_seen_at": "2026-12-07T21:12:29.037656+00:00",
+    "seen_count": 3
   },
   "item_6680bb9c7d15": {
     "item_id": "item_6680bb9c7d15",
@@ -1246,8 +1246,8 @@
     "title": "Combatting adversarial distillation",
     "source": "company_blogs",
     "first_seen_at": "2026-11-23T19:40:26.077378+00:00",
-    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
-    "seen_count": 2
+    "last_seen_at": "2026-12-07T21:12:29.037656+00:00",
+    "seen_count": 3
   },
   "item_2a2973ee3be9": {
     "item_id": "item_2a2973ee3be9",
@@ -1256,8 +1256,8 @@
     "title": "Can AI help scientists identify promising drug candidates?",
     "source": "company_blogs",
     "first_seen_at": "2026-11-23T19:40:26.077378+00:00",
-    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
-    "seen_count": 2
+    "last_seen_at": "2026-12-07T21:12:29.037656+00:00",
+    "seen_count": 3
   },
   "item_7435218e65cc": {
     "item_id": "item_7435218e65cc",
@@ -1316,8 +1316,8 @@
     "title": "Netomi unlocks the agentic web for the enterprise",
     "source": "company_blogs",
     "first_seen_at": "2026-11-30T20:39:37.106703+00:00",
-    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
-    "seen_count": 1
+    "last_seen_at": "2026-12-07T21:12:29.037656+00:00",
+    "seen_count": 2
   },
   "item_c4be4acbdf56": {
     "item_id": "item_c4be4acbdf56",
@@ -1326,8 +1326,8 @@
     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
     "source": "company_blogs",
     "first_seen_at": "2026-11-30T20:39:37.106703+00:00",
-    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
-    "seen_count": 1
+    "last_seen_at": "2026-12-07T21:12:29.037656+00:00",
+    "seen_count": 2
   },
   "item_f41d13c97db2": {
     "item_id": "item_f41d13c97db2",
@@ -1336,8 +1336,8 @@
     "title": "Clay helps sales teams win with Codex and ChatGPT",
     "source": "company_blogs",
     "first_seen_at": "2026-11-30T20:39:37.106703+00:00",
-    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
-    "seen_count": 1
+    "last_seen_at": "2026-12-07T21:12:29.037656+00:00",
+    "seen_count": 2
   },
   "item_19ffd07df8ac": {
     "item_id": "item_19ffd07df8ac",
@@ -1346,8 +1346,8 @@
     "title": "How iFood scales coding agents across 15,000 repositories",
     "source": "company_blogs",
     "first_seen_at": "2026-11-30T20:39:37.106703+00:00",
-    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
-    "seen_count": 1
+    "last_seen_at": "2026-12-07T21:12:29.037656+00:00",
+    "seen_count": 2
   },
   "item_6bbaccf53a34": {
     "item_id": "item_6bbaccf53a34",
@@ -1356,7 +1356,27 @@
     "title": "Richpanel helps companies automate 50% of support in 30 days",
     "source": "company_blogs",
     "first_seen_at": "2026-11-30T20:39:37.106703+00:00",
-    "last_seen_at": "2026-11-30T20:39:37.106703+00:00",
+    "last_seen_at": "2026-12-07T21:12:29.037656+00:00",
+    "seen_count": 2
+  },
+  "item_068cc7a26738": {
+    "item_id": "item_068cc7a26738",
+    "canonical_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "content_fingerprint": "e1dae6b793c57084cd85b000370c93ea9249f0e9a77a86b35ebdc8f5e78df91c",
+    "title": "The demand for frontier intelligence",
+    "source": "company_blogs",
+    "first_seen_at": "2026-12-07T21:12:29.037656+00:00",
+    "last_seen_at": "2026-12-07T21:12:29.037656+00:00",
+    "seen_count": 1
+  },
+  "item_489cc5091471": {
+    "item_id": "item_489cc5091471",
+    "canonical_url": "https://openai.com/business/customer-stories/momentic",
+    "content_fingerprint": "f6c94338c0a3c0be8986f76da03b061469000eedc80c3604f0b0af1cef157c7d",
+    "title": "Momentic builds software tests that adapt as products change",
+    "source": "company_blogs",
+    "first_seen_at": "2026-12-07T21:12:29.037656+00:00",
+    "last_seen_at": "2026-12-07T21:12:29.037656+00:00",
     "seen_count": 1
   }
 }
